@@ -1,0 +1,328 @@
+NETWORK VERIFICATION REPORT
+Generated on: 2026-06-04 14:16:45
+==================================================
+
+\/\/\/\/\/\/ DEVICE: IOU2 \/\/\/\/\/\/
+
+--- 1. INTERFACE STATUS ---
+Command: show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                192.168.254.1   YES NVRAM  up                    up      
+Ethernet0/1                192.168.252.1   YES NVRAM  up                    up      
+Ethernet0/2                unassigned      YES NVRAM  administratively down down    
+Ethernet0/3                unassigned      YES NVRAM  administratively down down    
+Ethernet1/0                192.168.1.1     YES NVRAM  up                    up      
+Ethernet1/1                unassigned      YES NVRAM  administratively down down    
+Ethernet1/2                unassigned      YES NVRAM  administratively down down    
+Ethernet1/3                unassigned      YES NVRAM  administratively down down    
+Serial2/0                  unassigned      YES NVRAM  administratively down down    
+Serial2/1                  unassigned      YES NVRAM  administratively down down    
+Serial2/2                  unassigned      YES NVRAM  administratively down down    
+Serial2/3                  unassigned      YES NVRAM  administratively down down    
+Serial3/0                  unassigned      YES NVRAM  administratively down down    
+Serial3/1                  unassigned      YES NVRAM  administratively down down    
+Serial3/2                  unassigned      YES NVRAM  administratively down down    
+Serial3/3                  unassigned      YES NVRAM  administratively down down    
+IOU2#
+----------------------------------------
+
+--- 2. OSPF NEIGHBORS ---
+Command: show ip ospf neighbor
+IOU2#
+----------------------------------------
+
+--- 3. OSPF ROUTING TABLE ---
+Command: show ip route ospf
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override
+
+Gateway of last resort is not set
+
+IOU2#
+----------------------------------------
+
+--- 4. CONFIGURED USERS ---
+Command: show running-config | include username
+username minh_iou2 privilege 15 secret 5 $1$e6Ip$i5iaGBOsIhzd0YgR1fcqW1
+IOU2#
+----------------------------------------
+
+--- 5. SSH SERVICE STATUS ---
+Command: show ip ssh
+SSH Enabled - version 1.99
+Authentication methods:publickey,keyboard-interactive,password
+Encryption Algorithms:aes128-ctr,aes192-ctr,aes256-ctr,aes128-cbc,3des-cbc,aes192-cbc,aes256-cbc
+MAC Algorithms:hmac-sha1,hmac-sha1-96
+Authentication timeout: 120 secs; Authentication retries: 3
+Minimum expected Diffie Hellman key size : 1024 bits
+IOS Keys in SECSH format(ssh-rsa, base64 encoded):
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAAAgQDGcGkXyhU23b5CemQ16hmVmPuz06pz8gzKTXxrivhg
+DvB/67I/gewNioWr2z5y5o2NBqOXE6MgYR6bz4kGik+OUEKd2vvr2vqn5jk4+lJw+cKM9y+BP7WdpToP
+KRUjyu2zFkNA1wXWTtPBOk3E7C+ODc+w7BFU2bxP62DlSGSKfQ==                            
+IOU2#
+----------------------------------------
+
+--- 6. VTY (REMOTE ACCESS) CONFIG ---
+Command: show running-config | section line vty
+line vty 0 4
+ login local
+ transport input ssh
+IOU2#
+----------------------------------------
+
+--- 7. MOTD BANNER ---
+Command: show running-config | include banner
+banner motd ^C Authorized Access Only - Nhom 1 ^C
+IOU2#
+----------------------------------------
+
+/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
+
+
+\/\/\/\/\/\/ DEVICE: IOU4 \/\/\/\/\/\/
+
+--- 1. INTERFACE STATUS ---
+Command: show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                192.168.252.2   YES NVRAM  up                    up      
+Ethernet0/1                192.168.253.1   YES NVRAM  up                    up      
+Ethernet0/2                unassigned      YES NVRAM  administratively down down    
+Ethernet0/3                unassigned      YES NVRAM  administratively down down    
+Ethernet1/0                192.168.3.1     YES NVRAM  up                    up      
+Ethernet1/1                unassigned      YES NVRAM  administratively down down    
+Ethernet1/2                unassigned      YES NVRAM  administratively down down    
+Ethernet1/3                unassigned      YES NVRAM  administratively down down    
+Serial2/0                  unassigned      YES NVRAM  administratively down down    
+Serial2/1                  unassigned      YES NVRAM  administratively down down    
+Serial2/2                  unassigned      YES NVRAM  administratively down down    
+Serial2/3                  unassigned      YES NVRAM  administratively down down    
+Serial3/0                  unassigned      YES NVRAM  administratively down down    
+Serial3/1                  unassigned      YES NVRAM  administratively down down    
+Serial3/2                  unassigned      YES NVRAM  administratively down down    
+Serial3/3                  unassigned      YES NVRAM  administratively down down    
+IOU4#
+----------------------------------------
+
+--- 2. OSPF NEIGHBORS ---
+Command: show ip ospf neighbor
+IOU4#
+----------------------------------------
+
+--- 3. OSPF ROUTING TABLE ---
+Command: show ip route ospf
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override
+
+Gateway of last resort is not set
+
+IOU4#
+----------------------------------------
+
+--- 4. CONFIGURED USERS ---
+Command: show running-config | include username
+username minh_iou4 privilege 15 secret 5 $1$0xlG$pXYZY2hvS4DY6djS/DX/n1
+IOU4#
+----------------------------------------
+
+--- 5. SSH SERVICE STATUS ---
+Command: show ip ssh
+SSH Enabled - version 1.99
+Authentication methods:publickey,keyboard-interactive,password
+Encryption Algorithms:aes128-ctr,aes192-ctr,aes256-ctr,aes128-cbc,3des-cbc,aes192-cbc,aes256-cbc
+MAC Algorithms:hmac-sha1,hmac-sha1-96
+Authentication timeout: 120 secs; Authentication retries: 3
+Minimum expected Diffie Hellman key size : 1024 bits
+IOS Keys in SECSH format(ssh-rsa, base64 encoded):
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAAAgQCbQvpBLNti8HShE88WMjvJ9TFgFK/QK61ssQH2oI4J
+ocoOmSrM4QJDnm7+U2KXDcjygzyvEzpmPy4ht6jVmvp9S1hY5+T6YuwH5rdo7ANub4jp7ptdahZZJJru
+PSfb8kc9nkkoDRI276gSfvnWed2qOqw/wSUxCWT6FfCIi8Tq0Q==                            
+IOU4#
+----------------------------------------
+
+--- 6. VTY (REMOTE ACCESS) CONFIG ---
+Command: show running-config | section line vty
+line vty 0 4
+ login local
+ transport input ssh
+IOU4#
+----------------------------------------
+
+--- 7. MOTD BANNER ---
+Command: show running-config | include banner
+banner motd ^C Authorized Access Only - Nhom 1 ^C
+IOU4#
+----------------------------------------
+
+/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
+
+
+\/\/\/\/\/\/ DEVICE: IOU1 \/\/\/\/\/\/
+
+--- 1. INTERFACE STATUS ---
+Command: show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                192.168.254.2   YES NVRAM  up                    up      
+Ethernet0/1                192.168.253.2   YES NVRAM  up                    up      
+Ethernet0/2                unassigned      YES DHCP   up                    up      
+Ethernet0/3                unassigned      YES NVRAM  administratively down down    
+Ethernet1/0                192.168.2.1     YES NVRAM  up                    up      
+Ethernet1/1                192.168.10.1    YES NVRAM  up                    up      
+Ethernet1/2                unassigned      YES NVRAM  administratively down down    
+Ethernet1/3                unassigned      YES NVRAM  administratively down down    
+Serial2/0                  unassigned      YES NVRAM  administratively down down    
+Serial2/1                  unassigned      YES NVRAM  administratively down down    
+Serial2/2                  unassigned      YES NVRAM  administratively down down    
+Serial2/3                  unassigned      YES NVRAM  administratively down down    
+Serial3/0                  unassigned      YES NVRAM  administratively down down    
+Serial3/1                  unassigned      YES NVRAM  administratively down down    
+Serial3/2                  unassigned      YES NVRAM  administratively down down    
+Serial3/3                  unassigned      YES NVRAM  administratively down down    
+IOU1#
+----------------------------------------
+
+--- 2. OSPF NEIGHBORS ---
+Command: show ip ospf neighbor
+IOU1#
+----------------------------------------
+
+--- 3. OSPF ROUTING TABLE ---
+Command: show ip route ospf
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route, H - NHRP, l - LISP
+       a - application route
+       + - replicated route, % - next hop override
+
+Gateway of last resort is not set
+
+IOU1#
+----------------------------------------
+
+--- 4. CONFIGURED USERS ---
+Command: show running-config | include username
+username minh_iou1 privilege 15 secret 5 $1$W2TU$7jpV2Km7MhMuiuVX7k/nI/
+IOU1#
+----------------------------------------
+
+--- 5. SSH SERVICE STATUS ---
+Command: show ip ssh
+SSH Enabled - version 1.99
+Authentication methods:publickey,keyboard-interactive,password
+Encryption Algorithms:aes128-ctr,aes192-ctr,aes256-ctr,aes128-cbc,3des-cbc,aes192-cbc,aes256-cbc
+MAC Algorithms:hmac-sha1,hmac-sha1-96
+Authentication timeout: 120 secs; Authentication retries: 3
+Minimum expected Diffie Hellman key size : 1024 bits
+IOS Keys in SECSH format(ssh-rsa, base64 encoded):
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAAAgQCZW1jy6/6KZ2hdyG56QBHxLqtCQeIsMjwvcE2B5JAQ
+Esl8+CH9hx2mFF9NfJDvusxENLakDjlfP6CHrZ4WxYzYBcG5Dr0nV0OynVWQHWK0K2K5hq/AELH5buuU
+UVvcUVlly441J8pE7jboryCoXKq4SdtTRdrfF5RUhd4FC48Aww==                            
+IOU1#
+----------------------------------------
+
+--- 6. VTY (REMOTE ACCESS) CONFIG ---
+Command: show running-config | section line vty
+line vty 0 4
+ login local
+ transport input ssh
+IOU1#
+----------------------------------------
+
+--- 7. MOTD BANNER ---
+Command: show running-config | include banner
+banner motd ^C Authorized Access Only - Nhom 1 ^C
+IOU1#
+----------------------------------------
+
+/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
+
+
+\/\/\/\/\/\/ DEVICE: IOU3 \/\/\/\/\/\/
+
+--- 1. INTERFACE STATUS ---
+Command: show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                unassigned      YES DHCP   up                    up      
+Ethernet0/1                8.8.8.1         YES NVRAM  up                    up      
+Ethernet0/2                unassigned      YES NVRAM  administratively down down    
+Ethernet0/3                unassigned      YES NVRAM  administratively down down    
+Ethernet1/0                unassigned      YES NVRAM  administratively down down    
+Ethernet1/1                unassigned      YES NVRAM  administratively down down    
+Ethernet1/2                unassigned      YES NVRAM  administratively down down    
+Ethernet1/3                unassigned      YES NVRAM  administratively down down    
+Serial2/0                  unassigned      YES NVRAM  administratively down down    
+Serial2/1                  unassigned      YES NVRAM  administratively down down    
+Serial2/2                  unassigned      YES NVRAM  administratively down down    
+Serial2/3                  unassigned      YES NVRAM  administratively down down    
+Serial3/0                  unassigned      YES NVRAM  administratively down down    
+Serial3/1                  unassigned      YES NVRAM  administratively down down    
+Serial3/2                  unassigned      YES NVRAM  administratively down down    
+Serial3/3                  unassigned      YES NVRAM  administratively down down    
+IOU3#
+----------------------------------------
+
+--- 2. OSPF NEIGHBORS ---
+Command: show ip ospf neighbor
+IOU3#
+----------------------------------------
+
+--- 3. OSPF ROUTING TABLE ---
+Command: show ip route ospf
+IOU3#
+----------------------------------------
+
+--- 4. CONFIGURED USERS ---
+Command: show running-config | include username
+username minh_iou3 privilege 15 secret 5 $1$omBp$EmGK4O2JfLMaHFz1cbSxW1
+IOU3#
+----------------------------------------
+
+--- 5. SSH SERVICE STATUS ---
+Command: show ip ssh
+SSH Enabled - version 1.99
+Authentication methods:publickey,keyboard-interactive,password
+Encryption Algorithms:aes128-ctr,aes192-ctr,aes256-ctr,aes128-cbc,3des-cbc,aes192-cbc,aes256-cbc
+MAC Algorithms:hmac-sha1,hmac-sha1-96
+Authentication timeout: 120 secs; Authentication retries: 3
+Minimum expected Diffie Hellman key size : 1024 bits
+IOS Keys in SECSH format(ssh-rsa, base64 encoded):
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAAAgQDJaVsli6+MEgeTVp8XRpUH16wEpKijckAh5JwUIroj
+/mdG6cNt8/Lw6iO9zHi1NNvC4M3Z3hiPYc33LAaFJl7QUu8YmrIh1tTiLi/fPOCcCNQPG7FcWeRoQXkP
+3UucXbIpL5GfSeZanLRJ0DwEwJol4kxSMBjGQr3iXvcV3/Nxtw==                            
+IOU3#
+----------------------------------------
+
+--- 6. VTY (REMOTE ACCESS) CONFIG ---
+Command: show running-config | section line vty
+line vty 0 4
+ login local
+ transport input ssh
+IOU3#
+----------------------------------------
+
+--- 7. MOTD BANNER ---
+Command: show running-config | include banner
+banner motd ^C Authorized Access Only - Nhom 1 ^C
+IOU3#
+----------------------------------------
+
+/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/\/
+
+
